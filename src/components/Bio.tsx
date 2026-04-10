@@ -28,7 +28,7 @@ const Bio: React.FC = () => {
                 {s.value}
               </p>
               {/* text-dust passes contrast on bg-void */}
-              <p className="font-syne text-[9px] tracking-[0.35em] uppercase text-dust py-8">
+              <p className="font-syne text-[9px] tracking-[0.35em] uppercase text-dust py-4">
                 {s.label}
               </p>
             </div>
